@@ -1,0 +1,17 @@
+[build]
+  publish = "site"
+
+[build.processing]
+  skip_processing = false
+
+[[headers]]
+  for = "/downloads/exitdentce.exe"
+  [headers.values]
+    Content-Type = "application/x-msdownload"
+    Content-Disposition = "attachment; filename=exitdentce.exe"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
